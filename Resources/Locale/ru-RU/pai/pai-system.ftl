@@ -20,3 +20,8 @@ pai-system-pai-name = пИИ { CAPITALIZE($owner) }
 pai-system-pai-name-raw = пИИ { $name }
 pai-system-brick-popup = Микросхемы пИИ громко хлопают и перегорают!
 pai-system-scramble-popup = Микросхемы пИИ перенапряжены электричеством!
+pai-system-role-name-centcom = Персональный ИИ ЦентКома
+pai-system-role-description-centcom =
+    Станьте чьим-нибудь приятелем из Центрального Командования и помогите наладить порядок!
+    (Воспоминания *не* прилагаются.)
+
